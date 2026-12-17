@@ -20,7 +20,10 @@ Aplikasi katalog menu kantin kampus dan pemesanan berbasis Flutter dengan penera
 ### Ukuran HP (Portrait & Landscape)
 | Menu (Portrait) | Pesanan (Portrait) | Menu / Pesanan (Landscape) |
 | --- | --- | --- |
-| ![Menu HP Portrait](screenshots/hp-menu-portrait.png) | ![Pesanan HP Portrait](screenshots/hp-pesanan-portrait.png) | ![HP Landscape](screenshots/hp-landscape.png) |
+| ![Menu HP Portrait]<img width="550" height="1069" alt="Screenshot 2026-12-17 113104" src="https://github.com/user-attachments/assets/3ee36687-c8ea-408f-9f21-8ad3128f0d49" />
+ | ![Pesanan HP Portrait]<img width="1920" height="1200" alt="Screenshot 2026-12-17 123953" src="https://github.com/user-attachments/assets/c561c76f-8aa4-45d1-87ef-acea3ce6d47a" />
+ | ![HP Landscape]<img width="745" height="998" alt="Screenshot 2026-12-17 113221" src="https://github.com/user-attachments/assets/2ecf0389-6bc9-465c-aea9-7d781b0f0ae7" />
+ |
 
 ### Ukuran Tablet / Layar Lebar
 | Menu Grid + Detail (Tablet) | Pesanan (Tablet) |
